@@ -1,4 +1,4 @@
-export interface PersonalData {
+aexport interface PersonalData {
   personalInfo: {
     name: string;
     title: string;
@@ -45,7 +45,7 @@ export const personalData: PersonalData = {
   skills: {
     languages: [
       { name: "Java / Java-EE", level: 5 },
-      { name: "Java 17", level: 5 },
+      { name: "Java 21", level: 5 },
       { name: "TypeScript / JavaScript", level: 4 },
       { name: "XML, XSLT, XPath", level: 4 },
       { name: "JSON", level: 5 },
@@ -54,7 +54,7 @@ export const personalData: PersonalData = {
     frameworks: [
       { name: "Spring Boot", level: 5 },
       { name: "Spring Framework", level: 5 },
-      { name: "Quarkus", level: 4 },
+      { name: "Quarkus", level: 5 },
       { name: "EJB 3.1", level: 5 },
       { name: "JPA / EclipseLink", level: 5 },
       { name: "Mutiny (Reactive)", level: 4 },
@@ -84,6 +84,13 @@ export const personalData: PersonalData = {
     ]
   },
   experience: [
+    {
+      company: "Deutsche Rentenversicherung Bund",
+      position: "Senior-Entwicker",
+      period: "3/2026 - jetzt",
+      description: "Entwicklung in verschiedenen Projekten von rvEvolution",
+      technologies: ["Java 21", "Quarkus", "Docker", "OpenShift", "REST", "Java MQ", "OpenAPI" ]
+    },
     {
       company: "Bildungsportal IT.NRW",
       position: "Senior-Entwickler",
