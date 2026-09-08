@@ -94,7 +94,7 @@ export const personalData: PersonalData = {
     {
       company: "Bildungsportal IT.NRW",
       position: "Senior-Entwickler",
-      period: "06/2025 – jetzt",
+      period: "06/2025 – 3/2026",
       description: "Betreuung der Anwendungen des Bildungsportals. Migration auf Tomcat 10 & Java 17, Behebung von Pentest-Schwachstellen, allgemeine Fehlerkorrekturen.",
       technologies: ["Java 17", "Spring", "Spring Boot", "Tomcat 7/10", "Maven", "GitLab", "Weld", "JSP", "JSF", "Primefaces", "Omnifaces"]
     },
