@@ -1,4 +1,4 @@
-aexport interface PersonalData {
+export interface PersonalData {
   personalInfo: {
     name: string;
     title: string;
