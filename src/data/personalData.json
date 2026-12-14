@@ -55,7 +55,7 @@
       "position": "Senior-Entwicker",
       "period": "3/2026 - jetzt",
       "description": "Entwicklung in verschiedenen Projekten von rvEvolution",
-      "technologies": ["Java 21", "Quarkus", "Docker", "OpenShift", "REST", "Java MQ", "OpenAPI" ]
+      "technologies": ["Java 21", "Quarkus", "Docker", "OpenShift", "REST", "Java MQ", "OpenAPI", "Camunda", "Angular"]
     },
     {
       "company": "Bildungsportal IT.NRW",
