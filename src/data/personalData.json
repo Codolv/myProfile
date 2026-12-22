@@ -29,10 +29,11 @@
       { "name": "JUnit / Mockito", "level": 5 }
     ],
     "tools": [
+      { "name": "Camunda", "level": 3 },
       { "name": "Maven", "level": 5 },
       { "name": "Git / GitLab / GitHub", "level": 5 },
       { "name": "Docker / Kubernetes", "level": 4 },
-      { "name": "OpenShift", "level": 3}
+      { "name": "OpenShift", "level": 3 },
       { "name": "Kafka", "level": 4 },
       { "name": "Jenkins / GitHub Actions", "level": 4 },
       { "name": "Oracle Weblogic / Tomcat", "level": 5 },
@@ -54,13 +55,13 @@
       "company": "Deutsche Rentenversicherung Bund",
       "position": "Senior-Entwicker",
       "period": "3/2026 - jetzt",
-      "description": "Entwicklung in verschiedenen Projekten von rvEvolution",
+      "description": "Entwicklung und Implementierung von Services zur Steuerung und Integration von Camunda-basierten Workflows. Anbindung und Kommunikation mit externen Services über REST-Schnittstellen und Message Queues sowie Konzeption und Entwicklung eines Angular-basierten Frontends.",
       "technologies": ["Java 21", "Quarkus", "Docker", "OpenShift", "REST", "Java MQ", "OpenAPI", "Camunda", "Angular"]
     },
     {
       "company": "Bildungsportal IT.NRW",
       "position": "Senior-Entwickler",
-      "period": "06/2025 – 3/2016",
+      "period": "06/2025 – 3/2026",
       "description": "Betreuung der Anwendungen des Bildungsportals. Migration auf Tomcat 10 & Java 17, Behebung von Pentest-Schwachstellen, allgemeine Fehlerkorrekturen.",
       "technologies": ["Java 17", "Spring", "Spring Boot", "Tomcat 7/10", "Maven", "GitLab", "Weld", "JSP", "JSF", "Primefaces", "Omnifaces"]
     },
