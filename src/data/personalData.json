@@ -5,7 +5,7 @@
     "location": "Nürnberg · Deutschland · Remote-freundlich",
     "email": "w.artes@posteo.de",
     "availability": "Verfügbar für Java-Backend- und Architekturprojekte – remote oder vor Ort in Nürnberg/Franken",
-    "description": "Ich modernisiere geschäftskritische Java-Systeme: vom gewachsenen Java-EE-Monolithen zu cloud-nativen Microservices mit Quarkus und Spring Boot, eventgetrieben mit Kafka, betrieben auf Kubernetes/OpenShift. Seit 2009 entwickle ich Java-Anwendungen, seit vielen Jahren mit Architekturverantwortung (iSAQB CPSA-Advanced-Module). Meine Schwerpunkte: Migration von Legacy-Systemen, Schnittstellen- und Integrationsarchitektur (REST, Kafka, Message Queues), Prozessautomatisierung mit Camunda sowie Angular-Frontends. Ich bin es gewohnt, in großen, regulierten Umgebungen mit hohen Anforderungen an Datenschutz, Sicherheit und Verfügbarkeit zu liefern – Erfahrung, die sich direkt auf Versicherungen, Banken und Industrie übertragen lässt."
+    "description": "Ich modernisiere geschäftskritische Java-Systeme: vom gewachsenen Java-EE-Monolithen zu cloud-nativen Microservices mit Quarkus und Spring Boot, eventgetrieben mit Kafka, betrieben auf Kubernetes/OpenShift. Seit 2009 entwickle ich Java-Anwendungen, seit vielen Jahren mit Architekturverantwortung (iSAQB CPSA-F). Meine Schwerpunkte: Migration von Legacy-Systemen, Schnittstellen- und Integrationsarchitektur (REST, Kafka, Message Queues), Prozessautomatisierung mit Camunda sowie Angular-Frontends. Ich bin es gewohnt, in großen, regulierten Umgebungen mit hohen Anforderungen an Datenschutz, Sicherheit und Verfügbarkeit zu liefern – Erfahrung, die sich direkt auf Versicherungen, Banken und Industrie übertragen lässt."
   },
   "skills": {
     "languages": [
@@ -123,12 +123,12 @@
     }
   ],
   "certifications": [
-    { "date": "März 2022", "title": "ISAQB Advanced Level – Evolution and Improvement of Software Architectures" },
-    { "date": "November 2021", "title": "ISAQB Advanced Level – Soft Skills for Software Architects" },
-    { "date": "Juni 2020", "title": "ISAQB Advanced Level – Domain Driven Design" },
-    { "date": "Januar 2020", "title": "ISAQB Advanced Level – Infrastructure, Container and Cloud Native" },
-    { "date": "März 2016", "title": "ISAQB Advanced Level – Architecture Documentation" },
-    { "date": "Dezember 2012", "title": "ISAQB Certified Professional for Software Architecture – Foundation Level" }
+    { "date": "Dezember 2012", "title": "Zertifikat: iSAQB Certified Professional for Software Architecture – Foundation Level (CPSA-F)" },
+    { "date": "März 2022", "title": "Schulung (iSAQB-Advanced-Lehrplan): Evolution and Improvement of Software Architectures" },
+    { "date": "November 2021", "title": "Schulung (iSAQB-Advanced-Lehrplan): Soft Skills for Software Architects" },
+    { "date": "Juni 2020", "title": "Schulung (iSAQB-Advanced-Lehrplan): Domain Driven Design" },
+    { "date": "Januar 2020", "title": "Schulung (iSAQB-Advanced-Lehrplan): Infrastructure, Container and Cloud Native" },
+    { "date": "März 2016", "title": "Schulung (iSAQB-Advanced-Lehrplan): Architecture Documentation" }
   ],
   "workPhilosophy": [
     "Bevorzuge langfristige Zusammenarbeit statt einmaliger Kurzprojekte.",
