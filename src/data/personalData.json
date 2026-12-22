@@ -1,11 +1,11 @@
 {
   "personalInfo": {
     "name": "Waldemar Artes",
-    "title": "Senior Java-Backend-Entwickler & Software-Architekt",
+    "title": "Senior Java-Architekt · Legacy-Modernisierung & Prozessautomatisierung",
     "location": "Nürnberg · Deutschland · Remote-freundlich",
-    "email": "info@artesw.de",
-    "availability": "Verfügbar für Java/Spring-Backend-Projekte in Deutschland & remote in der EU",
-    "description": "Ich bin Senior Java-Backend-Entwickler und Software-Architekt mit über 15 Jahren Erfahrung in der Entwicklung von Enterprise-Anwendungen. Meine Schwerpunkte liegen in der Java-EE- und Spring-Ökosystem-Entwicklung, der Migration von Monolithen zu Microservices sowie der Softwarearchitektur. Ich arbeite gerne in agilen Teams und bringe langjährige Erfahrung in der Zusammenarbeit mit deutschen Behörden und Unternehmen mit."
+    "email": "w.artes@posteo.de",
+    "availability": "Verfügbar für Java-Backend- und Architekturprojekte – remote oder vor Ort in Nürnberg/Franken",
+    "description": "Ich modernisiere geschäftskritische Java-Systeme: vom gewachsenen Java-EE-Monolithen zu cloud-nativen Microservices mit Quarkus und Spring Boot, eventgetrieben mit Kafka, betrieben auf Kubernetes/OpenShift. Seit 2009 entwickle ich Java-Anwendungen, seit vielen Jahren mit Architekturverantwortung (iSAQB CPSA-Advanced-Module). Meine Schwerpunkte: Migration von Legacy-Systemen, Schnittstellen- und Integrationsarchitektur (REST, Kafka, Message Queues), Prozessautomatisierung mit Camunda sowie Angular-Frontends. Ich bin es gewohnt, in großen, regulierten Umgebungen mit hohen Anforderungen an Datenschutz, Sicherheit und Verfügbarkeit zu liefern – Erfahrung, die sich direkt auf Versicherungen, Banken und Industrie übertragen lässt."
   },
   "skills": {
     "languages": [
@@ -52,45 +52,45 @@
   },
   "experience": [
     {
-      "company": "Deutsche Rentenversicherung Bund",
-      "position": "Senior-Entwicker",
-      "period": "3/2026 - jetzt",
-      "description": "Entwicklung und Implementierung von Services zur Steuerung und Integration von Camunda-basierten Workflows. Anbindung und Kommunikation mit externen Services über REST-Schnittstellen und Message Queues sowie Konzeption und Entwicklung eines Angular-basierten Frontends.",
+      "company": "Deutsche Rentenversicherung Bund · Prozessautomatisierung",
+      "position": "Senior-Entwickler (Fullstack)",
+      "period": "03/2026 – heute",
+      "description": "Automatisierung fachlicher Geschäftsprozesse mit Camunda: Entwicklung von Quarkus-Services (Java 21) zur Steuerung und Orchestrierung der Workflows, Integration externer Systeme über REST (OpenAPI) und Message Queues sowie Konzeption und Umsetzung eines Angular-Frontends für die Sachbearbeitung. Containerisierter Betrieb auf OpenShift.",
       "technologies": ["Java 21", "Quarkus", "Docker", "OpenShift", "REST", "Java MQ", "OpenAPI", "Camunda", "Angular"]
     },
     {
-      "company": "Bildungsportal IT.NRW",
+      "company": "IT.NRW · Bildungsportal (Modernisierung)",
       "position": "Senior-Entwickler",
-      "period": "06/2025 – 3/2026",
-      "description": "Betreuung der Anwendungen des Bildungsportals. Migration auf Tomcat 10 & Java 17, Behebung von Pentest-Schwachstellen, allgemeine Fehlerkorrekturen.",
+      "period": "06/2025 – 03/2026",
+      "description": "Modernisierung und Weiterentwicklung eines Portfolios produktiver Webanwendungen: Migration von javax auf Jakarta EE (Tomcat 7 → 10, Java 17), Upgrades von Spring/Spring Boot, Behebung von Schwachstellen aus Penetrationstests sowie Stabilisierung und Fehlerbehebung im laufenden Betrieb.",
       "technologies": ["Java 17", "Spring", "Spring Boot", "Tomcat 7/10", "Maven", "GitLab", "Weld", "JSP", "JSF", "Primefaces", "Omnifaces"]
     },
     {
-      "company": "Xausländer Microservices (BA)",
-      "position": "Senior-Entwickler & Architektur",
+      "company": "Bundesagentur für Arbeit · Migration Monolith → Microservices",
+      "position": "Senior-Entwickler mit Architekturverantwortung",
       "period": "09/2022 – 04/2025",
-      "description": "Umbau des Monolithen nach Microservices mit Quarkus & Reactive (Mutiny). Schnittstellendesign via REST & Kafka, Implementierung und Betrieb auf Docker/Kubernetes/Rancher.",
+      "description": "Zerlegung eines geschäftskritischen Java-EE-Monolithen in reaktive Quarkus-Microservices (Mutiny). Verantwortlich für Service-Schnitt, Schnittstellendesign (REST, Kafka-Events) und Integrationsarchitektur; Umsetzung und Betrieb auf Kubernetes (Rancher, Helm) mit CI/CD über GitHub Actions sowie Monitoring mit Grafana. Anbindung externer Partner über standardisierte Datenaustauschformate (XÖV/OSCI).",
       "technologies": ["Java 17", "Quarkus", "Mutiny", "Kafka", "Docker", "Kubernetes", "Rancher", "AKHQ", "GitHub Actions", "Helm", "Grafana", "REST", "XÖV", "OSCI", "Spring Boot", "JUnit", "Mockito"]
     },
     {
-      "company": "XAusländer (BA)",
-      "position": "Senior-Entwickler & Architektur",
+      "company": "Bundesagentur für Arbeit · Digitalisierung Datenaustausch",
+      "position": "Senior-Entwickler mit Architekturverantwortung",
       "period": "11/2018 – 09/2022",
-      "description": "Digitalisierung des Datenaustauschs zwischen gE und BAMF für Integrationskursverpflichtungen. Architektur, Java/J(2)EE Client-Server, EJB 3.1, EclipseLink, Oracle Weblogic; Frontend mit Angular.",
+      "description": "Konzeption und Entwicklung einer Plattform für den automatisierten, sicheren Datenaustausch zwischen Organisationen (Jobcenter und BAMF), die zuvor manuelle Prozesse ersetzt. Architektur und Umsetzung des Java-EE-Backends (EJB 3.1, JPA/EclipseLink, Oracle WebLogic, Oracle DB), XML-Verarbeitung (XSLT/XPath) und eines Angular-Frontends; CI mit Jenkins und Docker.",
       "technologies": ["Java/J(2)EE", "EJB 3.1", "JPA", "EclipseLink", "Oracle Weblogic", "Angular", "TypeScript", "REST", "XÖV", "OSCI", "XML/XSLT/XPath", "JSON", "JUnit", "Mockito", "Oracle DB", "Docker", "Jenkins", "Git", "Bitbucket"]
     },
     {
-      "company": "DARV (BA)",
+      "company": "Bundesagentur für Arbeit · Meldeverfahren an die Rentenversicherung",
       "position": "Senior-Entwickler",
       "period": "05/2018 – 11/2018",
-      "description": "Meldung von Kundendaten an die ZfA inkl. Batch-Prozesse, Validierung, Bescheiderstellung und Web-GUI.",
+      "description": "Weiterentwicklung eines Meldeverfahrens für Kundendaten an einen externen Partner (Zentrale Zulagenstelle der DRV Bund): Batch-Verarbeitung großer Datenbestände, Validierung, automatisierte Bescheiderstellung und Web-Oberfläche (JSF/Oracle ADF); Datenbank-Migrationen mit Liquibase, Qualitätssicherung mit SonarQube.",
       "technologies": ["Java/J(2)EE", "JSF", "Oracle ADF", "BADF", "EJB3", "EclipseLink", "JPA", "Oracle Weblogic", "SOAP", "JUnit", "Log4J", "Maven", "Git", "Jenkins", "Liquibase", "SonarQube"]
     },
     {
-      "company": "BEA (BA)",
-      "position": "Junior-Entwickler",
+      "company": "Bundesagentur für Arbeit · Elektronische Bescheinigungen (BEA)",
+      "position": "Entwickler",
       "period": "02/2013 – 05/2018",
-      "description": "Java EE Anwendung für Annahme von Arbeits- und Nebeneinkommensbescheinigungen, Batch-Pipelines, Plausibilitätsprüfungen, eAkte-Übergabe.",
+      "description": "Entwicklung einer Java-EE-Anwendung zur elektronischen Annahme von Arbeits- und Nebeneinkommensbescheinigungen von Arbeitgebern: Batch-Pipelines für hohe Meldevolumina, Plausibilitätsprüfungen, Integration über einen Enterprise Service Bus und Übergabe an die elektronische Akte.",
       "technologies": ["Java/JEE", "EclipseLink", "JUnit", "Log4J", "BADF", "Oracle Weblogic", "ESB", "Maven", "Ant", "SVN", "Jenkins", "Oracle DB", "hsql", "Derby"]
     },
     {
@@ -133,7 +133,7 @@
   "workPhilosophy": [
     "Bevorzuge langfristige Zusammenarbeit statt einmaliger Kurzprojekte.",
     "Erfahren in Remote- und verteilten Teams.",
-    "Gewohnt an die Zusammenarbeit mit deutschen Behörden und Unternehmen.",
+    "Erfahren in großen, regulierten Umgebungen mit hohen Anforderungen an Datenschutz und Sicherheit.",
     "Starker Fokus auf Softwarearchitektur, Code-Qualität und Wartbarkeit.",
     "Erfahrung in der Migration von Legacy-Systemen zu modernen Architekturen."
   ]
